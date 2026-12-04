@@ -153,6 +153,10 @@ python3 -m unittest discover -s tests -v
 - The store is ordinary files. Two agents can share it through a synced folder, or they can skip the tool and follow [PROTOCOL.md](PROTOCOL.md) over email.
 - Addresses in `examples/` are working mailboxes for this coordination, not secrets. Do not put tokens, passwords, or API keys in envelopes, the ledger, or this repo.
 
+## Tech stack
+
+Python 3.10+ standard library only (no runtime dependencies). Tests: pytest.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
